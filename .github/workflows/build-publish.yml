@@ -1,6 +1,7 @@
 name: Build and Publish bowtie2
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
